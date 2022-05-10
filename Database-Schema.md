@@ -32,8 +32,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id | integer | not null, primary key |
-| name | string (20) | not null |
-| key | string (4) | not null |
+| name | string (50) | not null |
+| key | string (5) | not null |
 
 ## `JoinUP`
 
