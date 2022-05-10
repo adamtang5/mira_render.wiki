@@ -19,7 +19,14 @@ Based on the following projects page of Jira Service Management.
 ![projects](https://user-images.githubusercontent.com/95706331/167694563-8dfaebc6-b80b-4447-82fc-886fe14be944.png)
 
 
-### Character Detail Page:
+### Issues List Page:
+Based on the following issues list page.
+![issues-list](https://user-images.githubusercontent.com/95706331/167695023-f8951df7-286e-4782-9adf-c4b918a6d260.png)
+
+
+### Issue Page
+Based on the following issue page.
+![issue-page](https://user-images.githubusercontent.com/95706331/167695199-eca1017b-9be6-4eae-b93b-e32a93812423.png)
 
 
 ## Front End Routes
