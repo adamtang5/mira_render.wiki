@@ -100,7 +100,6 @@
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| id | integer   | not null, primary key          |
 | issue_id        | integer   | not null, foreign key |
 | status_id   | integer   | indexed, foreign key |
 | created_at      | datetime  | not null                  |
