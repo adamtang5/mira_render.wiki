@@ -10,6 +10,8 @@ Based on the following splash page of Jira Service Management. I will simplify w
 
 
 ### User Profile Page:
+Based on the following user profile page of Jira Service Management. I will have fewer features and sections.
+![user-profile](https://user-images.githubusercontent.com/95706331/167694183-232dd95e-82b4-4aa5-ab4b-dade1e467421.png)
 
 
 ### Explore Page:
