@@ -34,19 +34,23 @@ Based on the following issue page.
 
 ### Splash/Home Page
 
-GET /
+`GET /`
 
 
 ### Profile Page
 
-GET /users/id
+`GET /users/:id`
 
 
-### Individual Character Page
+### Projects Page
 
-GET /characters/:id
+`GET /projects/`
 
 
-### Extended Comments Page
+### Issues List Page
 
-GET /comments/:id
+`GET /projects/:id/issues/`
+
+### Issue Page
+
+`GET /issues/:id`
