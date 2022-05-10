@@ -1,5 +1,5 @@
 
-![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167690244-db1ecd3f-6e1c-41ab-9e9a-f448510189ba.png)
+![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167715825-021a6acc-653b-4823-b56e-23d93824197b.png)
 
 
 # **Database Schema**
@@ -11,20 +11,10 @@
 | id             | integer   | not null, primary key     |
 | email          | string    | not null, indexed, unique |
 | hashed_password | string    | not null |
-
-
-## `UserDetails`
-
-| column name    | data type | details                   |
-|----------------|-----------|---------------------------|
-| id             | integer   | not null, primary key     |
-| user_id | integer | not null |
 | display_name    | string (50) | not null          |
 | avatar_url      | string    |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-
-* `user_id` references `Users` table
 
 
 ## `Projects`
