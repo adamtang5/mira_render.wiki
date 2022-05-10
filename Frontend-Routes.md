@@ -5,6 +5,7 @@
 
 
 ### Splash Page:
+![splash](https://user-images.githubusercontent.com/95706331/167693686-7676c226-6c16-46db-8811-a1211df7bd01.png)
 
 
 ### User Profile Page:
