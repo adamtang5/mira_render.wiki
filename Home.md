@@ -1,6 +1,6 @@
 # Welcome to the Mira wiki!
 
-Mira is a clone of Jira, a task management system where people can collaborate.
+Mira is a clone of Jira Service Management, a issue management system where people can track progress of tasks and issues, and collaborate with others.
 
 ## [Feature List](https://github.com/adamtang5/aa_mod7_capstone_project/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
