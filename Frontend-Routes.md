@@ -14,7 +14,9 @@ Based on the following user profile page of Jira Service Management. I will have
 ![user-profile](https://user-images.githubusercontent.com/95706331/167694183-232dd95e-82b4-4aa5-ab4b-dade1e467421.png)
 
 
-### Explore Page:
+### Projects Page:
+Based on the following projects page of Jira Service Management.
+![projects](https://user-images.githubusercontent.com/95706331/167694563-8dfaebc6-b80b-4447-82fc-886fe14be944.png)
 
 
 ### Character Detail Page:
