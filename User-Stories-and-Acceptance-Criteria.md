@@ -43,16 +43,6 @@ As a current user, logged-in user...
 * D: I want to be able to delete my comments that are no longer relevant to the issue.
 
 
-# Mentions
-
-As a current user, logged-in user...
-
-
-
-* C: I want to be able to mention another user in the body of an issue or in comments and that will grant that user access to that particular issue and to respond in comments.
-* R: I'd like to see in my mentions page the list of issues in which other users have mentioned me.
-
-
 # Issue Assignments
 
 As a current user, logged-in user...
