@@ -3,13 +3,13 @@
 
 ### Users
 
-GET /api/users_details/
+`GET /api/users_details/`
 
 
 
 * Returns the information for all users
 
-GET /api/users_details/:id
+`GET /api/users_details/:id`
 
 
 
@@ -18,25 +18,25 @@ GET /api/users_details/:id
 
 ### Sessions
 
-GET /api/auth/
+`GET /api/auth/`
 
 
 
 * Returns the information for the logged in user
 
-POST /api/auth/signup
+`POST /api/auth/signup`
 
 
 
 * Signs a new user up
 
-POST /api/auth/login
+`POST /api/auth/login`
 
 
 
 * Logs in a user
 
-GET /api/auth/logout
+`GET /api/auth/logout`
 
 
 
@@ -45,25 +45,25 @@ GET /api/auth/logout
 
 ### Projects
 
-GET /api/projects/
+`GET /api/projects/`
 
 
 
 * Returns the information for all projects
 
-POST /api/projects/
+`POST /api/projects/`
 
 
 
 * Creates a new project
 
-GET /api/projects/:id
+`GET /api/projects/:id`
 
 
 
 * Returns the information for one project
 
-DELETE /api/projects/:id
+`DELETE /api/projects/:id`
 
 
 
@@ -72,37 +72,37 @@ DELETE /api/projects/:id
 
 ### Issues
 
-GET /api/issues/
+`GET /api/issues/`
 
 
 
 * Returns the information for all issues
 
-POST /api/issues/
+`POST /api/issues/`
 
 
 
 * Creates a new issue
 
-GET /api/issues/:id
+`GET /api/issues/:id`
 
 
 
 * Returns the information for one issue
 
-PUT /api/issues/:id
+`PUT /api/issues/:id`
 
 
 
 * Edits the information for one issue
 
-DELETE /api/issues/:id
+`DELETE /api/issues/:id`
 
 
 
 * Deletes an issue
 
-GET /api/issues/:id/comments/
+`GET /api/issues/:id/comments/`
 
 
 
@@ -111,19 +111,19 @@ GET /api/issues/:id/comments/
 
 ### Comments
 
-POST /api/comments/
+`POST /api/comments/`
 
 
 
 * Creates a new comment
 
-PUT /api/comments/:id
+`PUT /api/comments/:id`
 
 
 
 * Edits a comment
 
-DELETE /api/comments/:id
+`DELETE /api/comments/:id`
 
 
 
