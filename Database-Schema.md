@@ -1,5 +1,5 @@
 
-![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167688493-f2a8b400-1468-4d83-8236-a0e01ef82b65.png)
+![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167690159-c2e45715-dd19-4fcf-9469-78e6dc68fb48.png)
 
 
 # **Database Schema**
@@ -84,6 +84,18 @@
 * `assignee_id` references `Users` table
 
 
+## `JoinIU`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| issue_id        | integer   | not null, foreign key |
+| user_id   | integer   | not null, foreign key |
+
+* `issue_id` references `Issues` table
+* `user_id` references `Users` table
+
+
+
 ## `JoinIS`
 
 | column name   | data type | details                        |
@@ -104,9 +116,11 @@
 |---------------|-----------|--------------------------------|
 | id | integer   | not null, primary key          |
 | issue_id        | integer   | not null, foreign key |
+| user_id        | integer   | not null, foreign key |
 | body | text | not null |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
 * `issue_id` references `Issues` table
+* `user_id` references `Users` table
 
