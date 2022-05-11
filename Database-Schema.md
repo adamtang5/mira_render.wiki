@@ -1,5 +1,5 @@
 
-![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167920493-e7675b92-9d26-40fc-8343-44fe47fba946.png)
+![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167922231-14784b30-c645-4e42-bc2b-b7ffbd051c29.png)
 
 
 # **Database Schema**
@@ -88,15 +88,17 @@
 
 
 
-## `JoinIS`
+## `StatusHistory`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
+| user_id   | integer   | indexed, foreign key |
 | issue_id        | integer   | not null, foreign key |
 | status_id   | integer   | indexed, foreign key |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* `user_id` references `Users` table
 * `issue_id` references `Issues` table
 * `status_id` references `Statuses` table
 
