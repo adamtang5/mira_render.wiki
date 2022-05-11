@@ -1,5 +1,5 @@
 
-![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167715825-021a6acc-653b-4823-b56e-23d93824197b.png)
+![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167872077-4b9f64fe-e170-4d91-84b4-f633c3333c46.png)
 
 
 # **Database Schema**
@@ -50,10 +50,9 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| status | string (50) | not null              |
-| type_id | integer   | not null, foreign key |
+| status | string (50) | not null |
+| adjacency_list | string | not null |
 
-* `type_id` references `IssueTypes` table
 
 
 ## `Issues`
