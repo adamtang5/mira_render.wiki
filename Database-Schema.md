@@ -1,5 +1,5 @@
 
-![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167872077-4b9f64fe-e170-4d91-84b4-f633c3333c46.png)
+![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167886558-161b4f75-a0c7-41de-a2c0-5b52501f3813.png)
 
 
 # **Database Schema**
@@ -60,6 +60,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
+| user_id | integer | foreign key |
 | project_id | integer   | not null, foreign key           |
 | project_idx | integer   | not null, calculated at creation |
 | title | string (255) | not null |
@@ -69,6 +70,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* `user_id` references `Users` table
 * `project_id` references `Projects` table
 * `type_id` references `IssueTypes` table
 * `assignee_id` references `Users` table
