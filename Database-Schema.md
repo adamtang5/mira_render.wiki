@@ -1,5 +1,5 @@
 
-![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167886558-161b4f75-a0c7-41de-a2c0-5b52501f3813.png)
+![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167920493-e7675b92-9d26-40fc-8343-44fe47fba946.png)
 
 
 # **Database Schema**
@@ -76,7 +76,7 @@
 * `assignee_id` references `Users` table
 
 
-## `JoinIU`
+## `Invites`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
