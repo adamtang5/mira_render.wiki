@@ -42,6 +42,7 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | type | string (50) | not null, indexed |
+| description | text | not null |
 
 
 ## `Statuses`
