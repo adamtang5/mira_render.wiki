@@ -1,5 +1,5 @@
 
-![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/167931340-5050344a-4cdc-4858-ac33-312538f499c9.png)
+![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/168136544-13f4290b-a363-4715-9641-c39e71f21c96.png)
 
 
 # **Database Schema**
@@ -60,13 +60,13 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| user_id | integer | foreign key |
+| submitter_id | integer | not null, foreign key |
+| assignee_id | integer | foreign key |
 | project_id | integer   | not null, foreign key           |
 | project_idx | integer   | not null, calculated at creation |
 | title | string (255) | not null |
 | body | text |  |
 | type_id | integer | not null, foreign key |
-| assignee_id | integer | foreign key |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -76,7 +76,7 @@
 * `assignee_id` references `Users` table
 
 
-## `Invites`
+## `JoinIU`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
