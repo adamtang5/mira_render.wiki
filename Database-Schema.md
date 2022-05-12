@@ -1,5 +1,5 @@
 
-![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/168136544-13f4290b-a363-4715-9641-c39e71f21c96.png)
+![Mira dbdiagram](https://user-images.githubusercontent.com/95706331/168165994-3b7e4822-e391-41ee-8732-74a154e33c60.png)
 
 
 # **Database Schema**
@@ -60,8 +60,6 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| submitter_id | integer | not null, foreign key |
-| assignee_id | integer | foreign key |
 | project_id | integer   | not null, foreign key           |
 | project_idx | integer   | not null, calculated at creation |
 | title | string (255) | not null |
@@ -70,21 +68,31 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* `user_id` references `Users` table
 * `project_id` references `Projects` table
 * `type_id` references `IssueTypes` table
-* `assignee_id` references `Users` table
+
+
+
+## `Roles`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id        | integer   | primary key, not null |
+| role   | string(20)   | unique, not null |
+
 
 
 ## `JoinIU`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| issue_id        | integer   | not null, foreign key |
-| user_id   | integer   | not null, foreign key |
+| issue_id        | integer   | primary key, not null, foreign key |
+| user_id   | integer   | primary key, not null, foreign key |
+| role_id   | integer   | not null, foreign key |
 
 * `issue_id` references `Issues` table
 * `user_id` references `Users` table
+* `role_id` references `Roles` table
 
 
 
